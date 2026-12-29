@@ -44,7 +44,7 @@ Jika kelompok kalian ingin coba platform lain (Railway, Fly.io, dll.) yang mungk
    ![Tampilan aplikasi FoodGo Setelah Deploy](bukti/sudah-online-menggunakan-domain-vercel.jpeg)
 
 
-2. Tabel perbandingan tanggung jawab kalian vs tanggung jawab platformK
+2. Tabel Perbandingan Tanggung Jawab Pengembang vs Tanggung Jawab Platform
 
    | Aspek | Tanggung Jawab Pengembang | Tanggung Jawab Platform PaaS |
    |---|---|---|
