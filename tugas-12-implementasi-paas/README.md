@@ -39,7 +39,7 @@ Jika kelompok kalian ingin coba platform lain (Railway, Fly.io, dll.) yang mungk
 ## Analisis Kelompok
 
 1. Hasil Deployment
-   - Pada Tugas 12, kelompok kami menggunakan Vercel untuk melakukan deployment aplikasi FoodGo. Aplikasi yang sebelumnya dibuat menggunakan Flask berhasil ditampilkan melalui URL publik sehingga bisa diakses langsung melalui browser. Pada halaman utama terdapat judul tugas, nama kelompok Yang Penting Happy, waktu server, dan tautan menuju endpoint /health.
+   - Kelompok kami menggunakan Vercel untuk melakukan deployment aplikasi FoodGo. Aplikasi yang sebelumnya dibuat menggunakan Flask berhasil ditampilkan melalui URL publik sehingga bisa diakses langsung melalui browser. Pada halaman utama terdapat judul tugas, nama kelompok Yang Penting Happy, waktu server, dan tautan menuju endpoint /health.
    - Link aplikasi: https://foodgo-paas-tugas12.vercel.app/
    ![Tampilan aplikasi FoodGo Setelah Deploy](bukti/sudah-online-menggunakan-domain-vercel.jpeg)
 
