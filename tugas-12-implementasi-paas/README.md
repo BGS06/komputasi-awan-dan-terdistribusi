@@ -36,6 +36,31 @@ Jika kelompok kalian ingin coba platform lain (Railway, Fly.io, dll.) yang mungk
 2. Tabel perbandingan **tanggung jawab kalian vs tanggung jawab platform** (kaitkan ke *Shared Responsibility* yang akan dibahas lebih dalam di Tugas 14).
 3. Apa yang terjadi jika aplikasi kalian butuh **library sistem operasi khusus** yang tidak didukung platform PaaS (mis. driver khusus) — jelaskan kapan justru IaaS/kontainer custom (Tugas 11) lebih tepat dibanding PaaS.
 
+## Analisis Kelompok
+
+1. Hasil Deployment
+   - Pada Tugas 12, kelompok kami menggunakan Vercel untuk melakukan deployment aplikasi FoodGo. Aplikasi yang sebelumnya dibuat menggunakan Flask berhasil ditampilkan melalui URL publik sehingga bisa diakses langsung melalui browser. Pada halaman utama terdapat judul tugas, nama kelompok Yang Penting Happy, waktu server, dan tautan menuju endpoint /health.
+   - Link aplikasi: https://foodgo-paas-tugas12.vercel.app/
+   ![Tampilan aplikasi FoodGo Setelah Deploy](bukti/sudah-online-menggunakan-domain-vercel.jpeg)
+
+
+2. Tabel perbandingan tanggung jawab kalian vs tanggung jawab platformK
+
+   | Aspek | Tanggung Jawab Pengembang | Tanggung Jawab Platform PaaS |
+   |---|---|---|
+   | Kode aplikasi | Membuat, mengembangkan, dan memperbaiki kode aplikasi Flask. | Menyediakan lingkungan untuk menjalankan aplikasi. |
+   | Dependensi | Menentukan library yang dibutuhkan melalui `requirements.txt`. | Memproses instalasi dependensi saat proses build. |
+   | Sistem operasi | Tidak perlu mengelola sistem operasi server secara langsung. | Mengelola sistem operasi dan pembaruan keamanan infrastruktur. |
+   | Web server | Tidak perlu memasang dan mengonfigurasi web server secara manual. | Menyediakan mekanisme untuk menjalankan dan melayani aplikasi. |
+   | Jaringan dan port | Menyesuaikan aplikasi dengan ketentuan platform. | Mengatur akses aplikasi melalui URL publik. |
+   | Keamanan | Menjaga keamanan kode, konfigurasi, dan data aplikasi. | Menjaga keamanan infrastruktur dan layanan yang dikelola. |
+   | HTTPS/TLS | Menggunakan domain dan konfigurasi yang tersedia. | Menyediakan dukungan HTTPS/TLS pada domain yang didukung. |
+   | Data | Mengelola data dan kebutuhan pencadangan aplikasi. | Menyediakan fasilitas penyimpanan sesuai layanan yang tersedia. |
+
+3. Keterbatasan PaaS
+   Ada kondisi ketika PaaS tidak bisa memenuhi kebutuhan aplikasi. Salah satunya jika aplikasi membutuhkan library atau komponen sistem operasi tertentu yang tidak tersedia di platform. Contohnya adalah driver khusus atau paket tambahan yang membutuhkan akses langsung ke sistem operasi. Hal ini berkaitan dengan keterbatasan akses pengguna terhadap lingkungan server. Pada PaaS, sistem operasi dan sebagian besar konfigurasi infrastruktur dikelola oleh penyedia layanan. Akibatnya, pengembang tidak sebebas ketika mengelola server sendiri. Jika kebutuhan aplikasi tidak didukung oleh PaaS, penggunaan IaaS bisa menjadi pilihan. Dengan IaaS, pengembang memiliki akses lebih luas untuk mengatur sistem operasi dan memasang kebutuhan tambahan. Alternatif lainnya adalah menggunakan Docker dengan custom image seperti pada Tugas 11, sehingga library dan konfigurasi lingkungan dapat ditentukan sendiri melalui `Dockerfile`. Jadi, PaaS lebih praktis untuk aplikasi yang bisa berjalan dengan lingkungan dan dependensi yang sudah didukung platform. Sementara itu, IaaS atau kontainer custom lebih cocok jika aplikasi membutuhkan pengaturan sistem operasi atau komponen khusus yang tidak dapat dipenuhi oleh PaaS.
+
+
 ## Struktur Submission
 
 ```
