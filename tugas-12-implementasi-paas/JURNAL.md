@@ -1,13 +1,13 @@
 # Jurnal Proses — Tugas 12
 
 ## Platform PaaS dipilih
-- Nama platform & alasan: ...
+- Nama platform & alasan: klp Kami pakai Vercel karena gratis tanpa memerlukan kartu kredit dan mendukung integrasi langsung dengan repositori GitHub untuk proses build dan deployment otomatis. Aplikasi Flask juga langsung bisa diakses lewat link publik tanpa ribet mengurus server dan HTTPS dari awal.
 
 ## Kendala saat deploy
-- Error build/start yang ditemui dan cara mengatasinya: ...
+- Error build/start yang ditemui dan cara mengatasinya: Tidak ada error build maupun start yang ditemui saat proses deployment.
 
 ## Link aplikasi aktif
-- ...
+- https://foodgo-paas-tugas12.vercel.app/
 
 ## Log Penggunaan AI (Level 2)
 
